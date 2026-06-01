@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "277928963855",
+    "project_id": "devoir-flutter-664f9",
+    "storage_bucket": "devoir-flutter-664f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277928963855:android:bddaa04ae3a4272d1ed87a",
+        "android_client_info": {
+          "package_name": "com.example.devoir_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEzdVTyRU4diAliYYW0V_sEcNzNx3r-qA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
